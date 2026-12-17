@@ -1,4 +1,0 @@
-/* Small custom stylesheet loaded after Bootstrap. */
-body { background: #f5f8fc; }
-.hero { background: #e6effa; border-radius: 1rem; }
-.product-image { max-height: 220px; object-fit: contain; background: #e6effa; }
