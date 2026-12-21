@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Variables</title>
+</head>
+<body>
+<h1>CampusBite - Variables</h1>
+<p id="result"></p>
+
+<script>
+// A variable stores a value.
+const food = "Biryani";   // Text (string)
+let quantity = 2;        // Number
+const available = true;  // Boolean (true or false)
+
+// let allows us to assign a new value.
+quantity = 3;
+
+// Display the values on the page.
+document.getElementById("result").textContent =
+    food + " | Quantity: " + quantity + " | Available: " + available;
+
+// See the same values in the browser Console (F12).
+console.log(food, quantity, available);
+</script>
+</body>
+</html>

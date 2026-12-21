@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript basics</title>
+
+</head>
+<body>
+<h1>CampusBite Bill - JavaScript recap</h1>
+<p>Food: Hyderabadi Biryani</p>
+<!-- Empty paragraphs: JavaScript fills them using their IDs. -->
+<p id="result"></p>
+<p id="message"></p>
+
+<script>
+// const: a value we do not reassign.
+const price = 120;
+let quantity = 2;  // let: the value can change.
+const maxQuantity = 5;
+
+// A function accepts inputs and returns the calculated result.
+function calculateTotal(price, quantity) {
+    return price * quantity;
+}
+
+// Call the function, then display its answer in the paragraph.
+let total = calculateTotal(price, quantity);
+document.getElementById("result").textContent = "Total: ₹" + total;
+
+// if/else chooses which message to display. || means OR.
+if (quantity < 1 || quantity > maxQuantity) {
+    document.getElementById("message").textContent = "Choose 1 to 5 items.";
+} else {
+    document.getElementById("message").textContent = "Quantity is valid.";
+}
+</script>
+</body>
+</html>

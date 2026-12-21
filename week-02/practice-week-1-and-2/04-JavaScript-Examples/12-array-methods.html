@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array methods</title>
+</head>
+<body>
+    <h1>Array methods</h1>
+    <p id="result"></p>
+
+<script>
+const foods = ["Idly", "Dosa"];
+foods.push("Biryani");
+foods.push("Burger");
+foods.pop(); // Remove the last item: Burger.
+
+document.getElementById("result").textContent = foods.join(", ");
+</script>
+</body>
+</html>

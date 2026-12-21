@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Quantity check</title>
+</head>
+<body>
+<h1>CampusBite - Quantity check</h1>
+<p id="message"></p>
+
+<script>
+let quantity = 6;
+
+// && means AND: both conditions must be true.
+if (quantity >= 1 && quantity <= 5) {
+    document.getElementById("message").textContent = "Valid quantity";
+} else {
+    document.getElementById("message").textContent = "Choose 1 to 5 items";
+}
+</script>
+</body>
+</html>

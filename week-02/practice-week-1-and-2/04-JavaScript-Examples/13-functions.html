@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Reuse a calculation</title>
+</head>
+<body>
+<h1>CampusBite - Reuse a calculation</h1>
+<p id="first"></p>
+<p id="second"></p>
+
+<script>
+// A function takes inputs and returns the result.
+function calculateTotal(price, quantity) {
+    return price * quantity;
+}
+
+// Call the same function with different inputs.
+document.getElementById("first").textContent =
+    "2 biryanis: ₹" + calculateTotal(120, 2);
+
+document.getElementById("second").textContent =
+    "3 veg meals: ₹" + calculateTotal(80, 3);
+</script>
+</body>
+</html>

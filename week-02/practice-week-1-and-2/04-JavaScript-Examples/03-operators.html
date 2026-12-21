@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Calculate a bill</title>
+</head>
+<body>
+<h1>CampusBite - Calculate a bill</h1>
+<p>Veg Meal: ₹80 each. Flat discount: ₹20.</p>
+<p id="total"></p>
+
+<script>
+const price = 80;
+const quantity = 2;
+const discount = 20;
+
+// * multiplies, - subtracts.
+const total = price * quantity - discount;
+
+// + joins text with the calculated number.
+document.getElementById("total").textContent = "Payable: ₹" + total;
+</script>
+</body>
+</html>

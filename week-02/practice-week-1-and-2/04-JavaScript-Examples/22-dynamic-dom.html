@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Build a favourites list</title>
+</head>
+<body>
+<h1>CampusBite - Build a favourites list</h1>
+<label for="food">Choose a food</label>
+<select id="food">
+    <option>Idly</option>
+    <option>Dosa</option>
+    <option>Biryani</option>
+</select>
+<button id="add" type="button">Add to list</button>
+<button id="remove" type="button">Remove last</button>
+<ul id="list"></ul>
+<p id="count" aria-live="polite">Items: 0</p>
+
+<script>
+const food = document.getElementById("food");
+const list = document.getElementById("list");
+const count = document.getElementById("count");
+
+function updateCount() {
+    count.textContent = "Items: " + list.children.length;
+}
+
+document.getElementById("add").addEventListener("click", function () {
+    // Create a new list item and add it to the existing list.
+    const item = document.createElement("li");
+    item.textContent = food.value;
+    list.appendChild(item);
+    updateCount();
+});
+
+document.getElementById("remove").addEventListener("click", function () {
+    // Remove the last item only if the list is not empty.
+    if (list.lastElementChild) {
+        list.lastElementChild.remove();
+        updateCount();
+    }
+});
+</script>
+</body>
+</html>

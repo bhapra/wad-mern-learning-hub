@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid - three columns</title>
+
+    <style>
+body { font-family: Arial, sans-serif; }
+.menu {
+    display: grid;  /* Arrange items in rows and columns */
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 12px; /* Space between cards */
+}
+article { background: #dcfce7; padding: 20px; border: 1px solid #86efac; }
+    </style>
+</head>
+<body>
+<h1>CampusBite Menu</h1>
+<p><strong>Grid:</strong> Resize the window. The layout stays at 3 columns.</p>
+<div class="menu">
+    <article>Veg Meal — ₹80</article>
+    <article>Biryani — ₹120</article>
+    <article>Paneer Rice Bowl — ₹110</article>
+    <article>Veg Sandwich — ₹50</article>
+    <article>Chicken Burger — ₹90</article>
+    <article>French Fries — ₹60</article>
+</div>
+
+</body>
+</html>

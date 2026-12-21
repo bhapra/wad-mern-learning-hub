@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Menu</title>
+</head>
+<body>
+
+    <header>
+        <div align="center">
+            <img src="images/logo.jpg" alt="CampusBite" width="340">
+            <br>
+            <strong>The VNRVJIET Campus Canteen</strong>
+            <nav>
+                <p>
+                    <a href="index.html">Home</a> |
+                    <a href="menu.html">Menu</a> |
+                    <a href="order.html">Place Order</a>
+                </p>
+            </nav>
+        </div>
+    </header>
+    <hr>
+
+    <main>
+        <h1>CampusBite Food Menu</h1>
+        <p>Explore our fresh and affordable meals, snacks and beverages.</p>
+        <p><a href="#combo">View Combo Offers</a></p>
+
+        <!-- rowspan combines rows; colspan combines columns. -->
+        <table border="1" cellspacing="0" cellpadding="7" width="90%" align="center">
+            <caption><strong>Today's Food Menu</strong></caption>
+            <thead>
+                <tr bgcolor="#dce4ef">
+                    <th>S.No.</th>
+                    <th>Food Item</th>
+                    <th>Category</th>
+                    <th>Type</th>
+                    <th>Price (₹)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td align="center">1</td>
+                    <td>Veg Meal</td>
+                    <th rowspan="3">Main Meals</th>
+                    <td align="center">Veg</td>
+                    <td align="center">80</td>
+                </tr>
+                <tr>
+                    <td align="center">2</td>
+                    <td>Hyderabadi Biryani</td>
+                    <td align="center">Non-Veg</td>
+                    <td align="center">120</td>
+                </tr>
+                <tr>
+                    <td align="center">3</td>
+                    <td>Paneer Rice Bowl</td>
+                    <td align="center">Veg</td>
+                    <td align="center">110</td>
+                </tr>
+                <tr>
+                    <td align="center">4</td>
+                    <td>Veg Sandwich</td>
+                    <th rowspan="3">Snacks</th>
+                    <td align="center">Veg</td>
+                    <td align="center">50</td>
+                </tr>
+                <tr>
+                    <td align="center">5</td>
+                    <td>Chicken Burger</td>
+                    <td align="center">Non-Veg</td>
+                    <td align="center">90</td>
+                </tr>
+                <tr>
+                    <td align="center">6</td>
+                    <td>French Fries</td>
+                    <td align="center">Veg</td>
+                    <td align="center">60</td>
+                </tr>
+                <tr>
+                    <td align="center">7</td>
+                    <td>Filter Coffee</td>
+                    <th rowspan="3">Beverages</th>
+                    <td align="center">Veg</td>
+                    <td align="center">20</td>
+                </tr>
+                <tr>
+                    <td align="center">8</td>
+                    <td>Cold Coffee</td>
+                    <td align="center">Veg</td>
+                    <td align="center">40</td>
+                </tr>
+                <tr>
+                    <td align="center">9</td>
+                    <td>Fresh Lime Soda</td>
+                    <td align="center">Veg</td>
+                    <td align="center">30</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr bgcolor="#dce4ef">
+                    <th colspan="4" align="left">Total Menu Items</th>
+                    <th>9</th>
+                </tr>
+            </tfoot>
+        </table>
+
+        <hr>
+
+        <table width="100%" cellpadding="8">
+            <tr>
+                <td width="50%" valign="top">
+                    <h2 id="combo">Today's Combo Offer</h2>
+                    <p>Chicken Burger + French Fries + Lime Soda</p>
+                    <p>Original Price: <del>₹180</del></p>
+                    <p><strong>Offer Price: <mark>₹150</mark></strong></p>
+                    <p><em>Offer valid for today only.</em></p>
+                </td>
+                <td valign="top">
+                    <h2>Menu Terms</h2>
+                    <ul>
+                        <li><strong>Veg</strong> – Food prepared without meat or fish.</li>
+                        <li><strong>Combo</strong> – A combination of food items at a special price.</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <p><a href="order.html">Place Your Order</a></p>
+    </main>
+
+    <hr>
+    <footer>
+        <p>College Website: <a href="https://vnrvjiet.ac.in/">vnrvjiet.ac.in</a></p>
+        <p>&copy; CampusBite</p>
+    </footer>
+
+</body>
+</html>

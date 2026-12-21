@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 5</title>
+    <!-- Load Bootstrap: its ready-made CSS classes are now available. -->
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+</head>
+<body>
+<!-- container: centred content; py-4: vertical padding -->
+<main class="container py-4">
+    <h1>CampusBite Menu</h1>
+    <p>Resize the window. Bootstrap classes control how many cards fit in each row.</p>
+    <!-- row groups columns; g-3 adds space between them. -->
+    <div class="row g-3">
+        <!-- Out of 12 units: 12 = full, 6 = half, 4 = third. -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+                <h2 class="h5">Veg Meal</h2>
+                <p>₹80</p>
+                <!-- btn creates a button style; btn-success makes it green. -->
+                <a href="../07-CampusBite-Project/01-Responsive-Website/order.html" class="btn btn-success">Order</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+                <h2 class="h5">Hyderabadi Biryani</h2>
+                <p>₹120</p>
+                <a href="../07-CampusBite-Project/01-Responsive-Website/order.html" class="btn btn-success">Order</a>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card p-3">
+                <h2 class="h5">Paneer Rice Bowl</h2>
+                <p>₹110</p>
+                <a href="../07-CampusBite-Project/01-Responsive-Website/order.html" class="btn btn-success">Order</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

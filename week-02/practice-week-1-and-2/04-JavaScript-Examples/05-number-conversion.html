@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to number</title>
+</head>
+<body>
+    <h1>Text to number</h1>
+    <p id="result"></p>
+
+<script>
+const text = "2";
+
+// + joins strings, but adds numbers.
+const joined = text + 1;
+const added = Number(text) + 1;
+
+document.getElementById("result").textContent =
+    "Without conversion: " + joined + " | With conversion: " + added;
+</script>
+</body>
+</html>

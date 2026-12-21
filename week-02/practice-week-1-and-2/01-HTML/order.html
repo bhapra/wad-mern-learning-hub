@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Place Order</title>
+    <!-- Shared CSS is empty for now. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CampusBite</h1>
+        <!-- Links connect the three pages. -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Place Order</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <h2>Place an Order</h2>
+        <p>Practice form only. No real order will be sent.</p>
+
+        <!-- A label's for value matches the input's id. -->
+        <form id="orderForm">
+            <fieldset>
+                <legend>Student Details</legend>
+                <p>
+                    <label for="student">Student name</label><br>
+                    <input id="student" name="student" required minlength="3" maxlength="50">
+                </p>
+                <p>
+                    <label for="department">Department</label><br>
+                    <select id="department" name="department" required>
+                        <option value="">Select department</option>
+                        <option>CSE</option>
+                        <option>IT</option>
+                        <option>ECE</option>
+                        <option>Other</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Order Details</legend>
+                <p>
+                    <label for="food">Food item</label><br>
+                    <select id="food" name="food" required>
+                        <option value="">Select food</option>
+                        <option>Veg Meal - ₹80</option>
+                        <option>Hyderabadi Biryani - ₹120</option>
+                        <option>Paneer Rice Bowl - ₹110</option>
+                        <option>Veg Sandwich - ₹50</option>
+                        <option>Chicken Burger - ₹90</option>
+                        <option>French Fries - ₹60</option>
+                        <option>Filter Coffee - ₹20</option>
+                        <option>Cold Coffee - ₹40</option>
+                        <option>Fresh Lime Soda - ₹30</option>
+                        <option>Snack Combo - ₹150</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="quantity">Quantity (1-5)</label><br>
+                    <input id="quantity" name="quantity" type="number" min="1" max="5" value="1" required>
+                </p>
+                <p>
+                    <label for="pickup">Pickup time</label><br>
+                    <input id="pickup" name="pickup" type="time" required>
+                </p>
+                <p>Dining preference:
+                    <label><input type="radio" name="dining" value="Dine-in" checked> Dine-in</label>
+                    <label><input type="radio" name="dining" value="Takeaway"> Takeaway</label>
+                </p>
+                <p>
+                    <label for="notes">Special instructions (optional)</label><br>
+                    <textarea id="notes" name="notes" rows="2" maxlength="100"></textarea>
+                </p>
+            </fieldset>
+
+            <!-- We enable Review Order when we add JavaScript. -->
+            <button type="submit" disabled>Review Order</button>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+
+    <hr>
+    <footer>© 2026 CampusBite</footer>
+</body>
+</html>

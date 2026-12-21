@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change page text with DOM</title>
+</head>
+<body>
+    <h1>Change page text with DOM</h1>
+    <p id="special">Today’s special: Not announced</p>
+
+<script>
+// Find the paragraph with the unique ID "special".
+const special = document.getElementById("special");
+
+// Replace its text without editing the HTML.
+special.textContent = "Today's special: Biryani - ₹120";
+</script>
+</body>
+</html>

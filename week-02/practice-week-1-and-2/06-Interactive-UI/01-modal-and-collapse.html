@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal, collapse and transition</title>
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+    <style>
+/* Make the hover movement smooth over 0.2 seconds. */
+.btn-success { transition: transform 0.2s ease; }
+.btn-success:hover { transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+<main class="container py-4">
+    <h1>CampusBite Offers</h1>
+    <p>Click for collapse and modal. Hover on View combo details for a smooth movement.</p>
+    <!-- Bootstrap opens/closes the element with id="details". -->
+    <button class="btn btn-success" type="button" data-bs-toggle="collapse"
+            data-bs-target="#details" aria-controls="details" aria-expanded="false">View combo details</button>
+    <div class="collapse mt-3" id="details">
+        <div class="card card-body">Burger, fries and fresh lime soda — ₹150.</div>
+    </div>
+    <!-- This button opens the modal with id="preview". -->
+    <button class="btn btn-outline-success mt-3" type="button" data-bs-toggle="modal"
+            data-bs-target="#preview">Preview offer</button>
+    <!-- Modal structure: dialog, content, header, body and footer. -->
+    <div class="modal fade" id="preview" tabindex="-1" aria-labelledby="previewTitle" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="previewTitle">Today's combo</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">Snack Combo — ₹150 (demo only).</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<!-- Bootstrap JavaScript makes collapse and modal work. -->
+<script src="../assets/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Menu</title>
+    <!-- Shared CSS is empty for now. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CampusBite</h1>
+        <!-- Links connect the three pages. -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Place Order</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <h2 id="meals">Today's Menu</h2>
+        <p>Meals, snacks and drinks at student-friendly prices.</p>
+
+        <!-- th = heading cell, td = data cell, tr = table row. -->
+        <table>
+            <caption>Food &amp; drinks - prices in rupees</caption>
+            <thead>
+                <tr><th>Category</th><th>Item</th><th>Price</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Meals</td><td>Veg Meal</td><td>₹80</td></tr>
+                <tr><td>Meals</td><td>Hyderabadi Biryani</td><td>₹120</td></tr>
+                <tr><td>Meals</td><td>Paneer Rice Bowl</td><td>₹110</td></tr>
+                <tr><td>Snacks</td><td>Veg Sandwich</td><td>₹50</td></tr>
+                <tr><td>Snacks</td><td>Chicken Burger</td><td>₹90</td></tr>
+                <tr><td>Snacks</td><td>French Fries</td><td>₹60</td></tr>
+                <tr><td>Drinks</td><td>Filter Coffee</td><td>₹20</td></tr>
+                <tr><td>Drinks</td><td>Cold Coffee</td><td>₹40</td></tr>
+                <tr><td>Drinks</td><td>Fresh Lime Soda</td><td>₹30</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Snack Combo - ₹150</h3>
+        <p>Chicken Burger + French Fries + Fresh Lime Soda.
+            Regular total: <del>₹180</del>.</p>
+        <a href="order.html">Place Order</a>
+    </main>
+
+    <hr>
+    <footer>© 2026 CampusBite</footer>
+</body>
+</html>

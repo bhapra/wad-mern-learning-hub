@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical operators</title>
+</head>
+<body>
+    <h1>Logical operators</h1>
+    <p id="result"></p>
+
+<script>
+const available = true;
+const open = true;
+const member = false;
+const coupon = false;
+
+// Both conditions must be true to order.
+const canOrder = available && open;
+
+// Either condition can qualify for a discount.
+const discount = member || coupon;
+
+document.getElementById("result").textContent =
+    "Can order: " + canOrder + " | Discount: " + discount;
+console.log("Canteen closed:", !open);
+</script>
+</body>
+</html>

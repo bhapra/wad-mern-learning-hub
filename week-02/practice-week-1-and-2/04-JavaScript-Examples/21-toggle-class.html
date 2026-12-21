@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change a CSS class</title>
+    <style>
+        .special { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Change a CSS class</h1>
+    <button id="highlight" type="button">Highlight</button>
+    <p id="food">Veg Meal - ₹80</p>
+
+<script>
+const food = document.getElementById("food");
+document.getElementById("highlight").addEventListener("click", function () {
+    food.classList.toggle("special");
+});
+</script>
+</body>
+</html>

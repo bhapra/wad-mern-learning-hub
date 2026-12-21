@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Welcome a student</title>
+</head>
+<body>
+<h1>CampusBite - Welcome a student</h1>
+<label for="student">Your first name</label>
+<input id="student" type="text" placeholder="e.g. Ravi">
+<button id="greet" type="button">Say hello</button>
+<p id="message" role="status"></p>
+
+<script>
+// Find the input, button and message using their IDs.
+const student = document.getElementById("student");
+const button = document.getElementById("greet");
+const message = document.getElementById("message");
+
+// Read the input when the button is clicked.
+button.addEventListener("click", function () {
+    const name = student.value.trim(); // Remove outer spaces
+
+    if (name === "") {
+        message.textContent = "Please enter your name.";
+    } else {
+        message.textContent = "Welcome to CampusBite, " + name + "!";
+    }
+});
+</script>
+</body>
+</html>

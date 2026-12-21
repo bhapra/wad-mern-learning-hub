@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click event</title>
+</head>
+<body>
+    <h1>Click event</h1>
+    <button id="offer" type="button">Show offer</button>
+    <p id="message" aria-live="polite"></p>
+
+<script>
+const offer = document.getElementById("offer");
+const message = document.getElementById("message");
+
+// Run this function only when the button is clicked.
+offer.addEventListener("click", function () {
+    message.textContent = "Snack Combo - ₹150";
+});
+</script>
+</body>
+</html>

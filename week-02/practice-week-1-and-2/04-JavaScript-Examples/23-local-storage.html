@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local storage</title>
+
+</head>
+<body>
+<h1>CampusBite Preference</h1>
+<label for="food">Favourite food</label>
+<select id="food">
+    <option>Veg Meal</option>
+    <option>Hyderabadi Biryani</option>
+    <option>Paneer Rice Bowl</option>
+</select>
+<button id="save" type="button">Save preference</button>
+<button id="clear" type="button">Clear preference</button>
+<p id="message" role="status"></p>
+
+<script>
+const food = document.getElementById("food");
+const message = document.getElementById("message");
+// A key is the name under which the browser saves a value.
+const key = "campusbite-demo-food";
+
+// On page load, read and restore the previously saved food.
+const savedFood = localStorage.getItem(key);
+if (savedFood) {
+    food.value = savedFood;
+    message.textContent = "Your saved preference was restored.";
+}
+
+document.getElementById("save").addEventListener("click", function () {
+    // Save only the selected food, not personal details.
+    localStorage.setItem(key, food.value);
+    message.textContent = "Saved. Refresh the page.";
+});
+
+document.getElementById("clear").addEventListener("click", function () {
+    // Delete the saved preference and reset the dropdown.
+    localStorage.removeItem(key);
+    food.selectedIndex = 0;
+    message.textContent = "Preference cleared.";
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email format</title>
+</head>
+<body>
+    <h2>03. Email format</h2>
+    <p>Use sample values only.</p>
+
+    <!-- Show success only after browser validation passes. Do not send data. -->
+    <form onsubmit="alert('Valid input!'); return false;">
+        <label>
+            Email:
+            <!-- The pattern requires a dot after @. -->
+            <input type="email" required pattern=".+@.+[.].+"
+                   title="Use an email such as student@example.com"
+                   placeholder="student@example.com">
+        </label>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

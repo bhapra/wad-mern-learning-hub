@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple conditions</title>
+</head>
+<body>
+    <h1>Multiple conditions</h1>
+    <p id="result"></p>
+
+<script>
+const hour = 13; // 24-hour clock
+let menu;
+
+if (hour < 11) {
+    menu = "Breakfast menu";
+} else if (hour < 16) {
+    menu = "Lunch menu";
+} else {
+    menu = "Snacks menu";
+}
+
+document.getElementById("result").textContent = menu;
+</script>
+</body>
+</html>

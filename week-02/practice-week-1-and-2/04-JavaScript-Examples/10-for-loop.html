@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Display a menu</title>
+</head>
+<body>
+<h1>CampusBite - Display a menu</h1>
+<pre id="menu"></pre>
+
+<script>
+// An array stores a list of values.
+const foods = ["Idly", "Dosa", "Biryani"];
+let output = "";
+
+// Start at index 0 and repeat once for each food.
+for (let i = 0; i < foods.length; i++) {
+    output = output + foods[i] + "\n"; // New line after each food
+}
+
+// pre keeps the line breaks visible.
+document.getElementById("menu").textContent = output;
+</script>
+</body>
+</html>

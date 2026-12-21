@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite | Place Order</title>
+    <!-- Load Bootstrap first, then our shared custom CSS. -->
+    <link rel="stylesheet" href="../../assets/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- The same navigation connects all three pages. -->
+<header class="site-header">
+    <nav class="site-nav">
+        <a class="brand" href="index.html">CampusBite</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html" aria-current="page">Place Order</a>
+        </div>
+    </nav>
+</header>
+<main class="page">
+    <h1>Place an Order</h1>
+    <p>Practice order form. No real order will be sent.</p>
+    <!-- Labels match input IDs; required fields must be filled. -->
+    <form id="orderForm" class="panel">
+        <fieldset>
+            <legend>Student details</legend>
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <label for="student" class="form-label">Student name</label>
+                    <input class="form-control" id="student" name="student" required minlength="3" maxlength="50" placeholder="Your name">
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="department" class="form-label">Department</label>
+                    <select id="department" class="form-select" name="department" required>
+                        <option value="">Select department</option><option>CSE</option><option>IT</option><option>ECE</option><option>Other</option>
+                    </select>
+                </div>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Order details</legend>
+            <div class="row g-3">
+                <div class="col-12 col-md-8">
+                    <label for="food" class="form-label">Food item</label>
+                    <!-- Each data-price stores the price for JavaScript in Week 2. -->
+                    <select id="food" name="food" class="form-select" required>
+                        <option value="">Select food</option>
+                        <option value="Veg Meal" data-price="80">Veg Meal — ₹80</option>
+                        <option value="Hyderabadi Biryani" data-price="120">Hyderabadi Biryani — ₹120</option>
+                        <option value="Paneer Rice Bowl" data-price="110">Paneer Rice Bowl — ₹110</option>
+                        <option value="Veg Sandwich" data-price="50">Veg Sandwich — ₹50</option>
+                        <option value="Chicken Burger" data-price="90">Chicken Burger — ₹90</option>
+                        <option value="French Fries" data-price="60">French Fries — ₹60</option>
+                        <option value="Filter Coffee" data-price="20">Filter Coffee — ₹20</option>
+                        <option value="Cold Coffee" data-price="40">Cold Coffee — ₹40</option>
+                        <option value="Fresh Lime Soda" data-price="30">Fresh Lime Soda — ₹30</option>
+                        <option value="Snack Combo" data-price="150">Snack Combo — ₹150</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-4">
+                    <label for="quantity" class="form-label">Quantity (1–5)</label>
+                    <input id="quantity" name="quantity" class="form-control" type="number" min="1" max="5" step="1" required value="1">
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="pickup" class="form-label">Pickup time</label>
+                    <input id="pickup" name="pickup" class="form-control" type="time" required>
+                </div>
+                <div class="col-12 col-md-6">
+                    <p class="form-label">Dining preference</p>
+                    <label class="me-3"><input type="radio" name="dining" value="Dine-in" checked> Dine-in</label>
+                    <label><input type="radio" name="dining" value="Takeaway"> Takeaway</label>
+                </div>
+                <div class="col-12">
+                    <label for="notes" class="form-label">Special instructions (optional)</label>
+                    <textarea id="notes" name="notes" class="form-control" rows="2" maxlength="100" placeholder="Any food preferences?"></textarea>
+                </div>
+            </div>
+        </fieldset>
+
+        <p>JavaScript will make this form interactive in Week 2.</p>
+        <!-- Week 1 is a visual prototype. Enable this button in Week 2. -->
+        <button type="submit" class="btn btn-success" disabled>Review order</button>
+        <button type="reset" class="btn btn-outline-secondary">Reset</button>
+    </form>
+
+</main>
+<footer class="site-footer">
+    <p>© 2026 CampusBite · Student learning project</p>
+</footer>
+
+</body>
+</html>

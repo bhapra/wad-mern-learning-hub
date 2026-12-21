@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown change event</title>
+</head>
+<body>
+    <h1>Dropdown change event</h1>
+    <label for="food">Food</label>
+    <select id="food">
+        <option>Idly</option>
+        <option>Dosa</option>
+        <option>Biryani</option>
+    </select>
+    <p id="message" aria-live="polite">Selected: Idly</p>
+
+<script>
+const food = document.getElementById("food");
+const message = document.getElementById("message");
+
+food.addEventListener("change", function () {
+    message.textContent = "Selected: " + food.value;
+});
+</script>
+</body>
+</html>

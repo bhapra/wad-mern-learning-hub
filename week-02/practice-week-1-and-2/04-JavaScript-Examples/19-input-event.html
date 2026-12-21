@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM and events</title>
+
+</head>
+<body>
+<h1>Order Biryani</h1>
+<p>Price: ₹120</p>
+<label for="quantity">Quantity</label>
+<!-- min/max/step allow whole numbers from 1 to 5. -->
+<input id="quantity" type="number" min="1" max="5" step="1" value="1" required>
+<button id="calculate" type="button">Calculate</button>
+<p id="total" aria-live="polite">Total: ₹120</p>
+
+<script>
+// Find HTML elements using their unique IDs.
+const quantity = document.getElementById("quantity");
+const total = document.getElementById("total");
+
+function updateTotal() {
+    // Input values are read as text. Convert to a number.
+    const count = Number(quantity.value);
+
+    // Reject the value if it breaks the HTML input rules.
+    // ! means "not".
+    if (!quantity.validity.valid) {
+        total.textContent = "Enter a whole number from 1 to 5.";
+    } else {
+        // textContent changes the text the user sees.
+        total.textContent = "Total: ₹" + (120 * count);
+    }
+}
+
+// Run the same function when the user clicks or changes quantity.
+document.getElementById("calculate").addEventListener("click", updateTotal);
+quantity.addEventListener("input", updateTotal);
+</script>
+</body>
+</html>
