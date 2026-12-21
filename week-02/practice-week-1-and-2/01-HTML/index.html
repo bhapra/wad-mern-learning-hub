@@ -3,53 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusBite | Home</title>
-    <!-- Shared CSS is empty for now. -->
-    <link rel="stylesheet" href="style.css">
+    <title>CampusBite - Home</title>
 </head>
 <body>
+
     <header>
-        <h1>CampusBite</h1>
-        <!-- Links connect the three pages. -->
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="menu.html">Menu</a>
-            <a href="order.html">Place Order</a>
-        </nav>
+        <div align="center">
+            <img src="images/logo.jpg" alt="CampusBite" width="340">
+            <br>
+            <strong>The VNRVJIET Campus Canteen</strong>
+            <nav>
+                <p>
+                    <a href="index.html">Home</a> |
+                    <a href="menu.html">Menu</a> |
+                    <a href="order.html">Place Order</a>
+                </p>
+            </nav>
+        </div>
     </header>
     <hr>
 
     <main>
-        <h2>Welcome to CampusBite</h2>
-        <p>Good food. Great campus days.</p>
-        <p>Explore today's menu and plan your next meal.</p>
+        <!-- Two columns using only HTML. CSS layouts will be covered later. -->
+        <table width="100%" cellpadding="8">
+            <tr>
+                <td width="50%" valign="top">
+                    <h1>Welcome to CampusBite</h1>
+                    <p>Your friendly campus canteen at VNRVJIET.<br>
+                    We serve <strong>delicious, hygienic and affordable food</strong>
+                    for students, faculty and staff.</p>
+                    <p><em>Good Food | Great Taste | Campus Vibes</em></p>
+                </td>
+                <td align="center">
+                    <img src="images/canteen.jpg" alt="CampusBite canteen" width="420">
+                    <br>
+                    <em>The Campus Canteen</em>
+                </td>
+            </tr>
+        </table>
 
-        <!-- Group these two sections so we can arrange them later using CSS. -->
-        <div>
-            <section>
-                <h3>Canteen Highlights</h3>
-                <ul>
-                    <li>Freshly prepared meals and snacks</li>
-                    <li>Student-friendly prices</li>
-                    <li>Dine-in or takeaway</li>
-                </ul>
-            </section>
-            <section>
-                <h3>How to Order</h3>
-                <ol>
-                    <li>Browse the menu.</li>
-                    <li>Choose a food item and quantity.</li>
-                    <li>Review your order details.</li>
-                </ol>
-            </section>
-        </div>
+        <hr>
 
-        <h3>Today's Special</h3>
-        <p>Hyderabadi Biryani - <strong>₹120</strong></p>
-        <a href="menu.html#meals">Explore menu</a>
+        <table width="100%" cellpadding="8">
+            <tr>
+                <td width="50%" valign="top">
+                    <h2>Canteen Highlights</h2>
+                    <ul>
+                        <li>Wide variety of meals and snacks</li>
+                        <li>Fresh and hygienic preparation</li>
+                        <li>Student-friendly prices</li>
+                        <li>Comfortable dining space</li>
+                        <li>Quick and friendly service</li>
+                    </ul>
+                </td>
+                <td valign="top">
+                    <h2>How to Order</h2>
+                    <ol>
+                        <li>Check today's menu.</li>
+                        <li>Choose your favourite food.</li>
+                        <li>Place your order.</li>
+                        <li>Collect your food and enjoy!</li>
+                    </ol>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h2>Today's Special</h2>
+        <table cellpadding="8">
+            <tr>
+                <td>
+                    <img src="images/biryani.jpg" alt="Hyderabadi biryani" width="270">
+                </td>
+                <td>
+                    <h3>Hyderabadi Biryani</h3>
+                    <p>Price: <strong>₹120</strong></p>
+                    <a href="menu.html">View Full Menu</a>
+                </td>
+            </tr>
+        </table>
     </main>
 
     <hr>
-    <footer>© 2026 CampusBite</footer>
+    <footer>
+        <p>College Website: <a href="https://vnrvjiet.ac.in/">vnrvjiet.ac.in</a></p>
+        <p>&copy; CampusBite</p>
+    </footer>
+
 </body>
 </html>
