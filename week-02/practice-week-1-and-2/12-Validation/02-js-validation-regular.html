@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript validation — regular function</title>
+    <script>
+        function validateForm() {
+            let name = document.getElementById("fullname").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let mobile = document.getElementById("mobile").value.trim();
+            let password = document.getElementById("password").value;
+            let confirm = document.getElementById("confirm").value;
+            let terms = document.getElementById("terms").checked;
+
+            if (name === "") {
+                alert("Enter your name");
+                return false;
+            }
+
+            if (email.includes("@") === false || email.includes(".") === false) {
+                alert("Email must contain @ and a dot");
+                return false;
+            }
+
+            // Exactly ten digits from 0 to 9.
+            if (!/^[0-9]{10}$/.test(mobile)) {
+                alert("Enter a 10 digit mobile number");
+                return false;
+            }
+
+            if (password.length < 8) {
+                alert("Password must have at least 8 characters");
+                return false;
+            }
+
+            if (password !== confirm) {
+                alert("Passwords do not match");
+                return false;
+            }
+
+            if (terms === false) {
+                alert("Please agree to the rules");
+                return false;
+            }
+
+            alert("Validation successful! No account was created.");
+            return false; // Classroom demo: do not submit.
+        }
+    </script>
+</head>
+<body>
+
+    <h2>CampusBite - Student Registration</h2>
+    <p>Use sample details only.</p>
+    <form method="post" novalidate onsubmit="return validateForm()">
+        <label for="fullname">Full Name:</label>
+        <input id="fullname" type="text"><br><br>
+        <label for="email">Email:</label>
+        <input id="email" type="email"><br><br>
+        <label for="mobile">Mobile:</label>
+        <input id="mobile" type="tel"><br><br>
+        <label for="password">Password:</label>
+        <input id="password" type="password"><br><br>
+        <label for="confirm">Confirm Password:</label>
+        <input id="confirm" type="password"><br><br>
+        <label><input type="checkbox" id="terms"> I agree to the rules</label><br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>

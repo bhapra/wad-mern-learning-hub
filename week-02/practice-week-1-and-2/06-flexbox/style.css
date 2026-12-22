@@ -63,6 +63,7 @@ nav {
     background-color: #b84300;
     padding: 15px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 30px;
 }

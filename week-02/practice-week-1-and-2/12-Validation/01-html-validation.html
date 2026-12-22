@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML built-in validation</title>
+</head>
+<body>
+
+    <h2>CampusBite - HTML Validation</h2>
+    <p>Use sample details only.</p>
+    <form method="post" onsubmit="alert('Browser validation passed!'); return false;">
+        <label for="name">Name:</label>
+        <input id="name" type="text" required minlength="3"><br><br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" required><br><br>
+        <label for="mobile">Mobile:</label>
+        <input id="mobile" type="tel" required pattern="[0-9]{10}"><br><br>
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>

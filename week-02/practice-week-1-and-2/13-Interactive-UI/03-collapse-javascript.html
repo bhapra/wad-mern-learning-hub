@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Collapsible section — JavaScript and CSS</title>
+    <style>
+        #rules {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s;
+        }
+
+        #rules.show {
+            max-height: 200px;
+        }
+    </style>
+    <script>
+        function toggleRules() {
+            document.getElementById("rules").classList.toggle("show");
+        }
+    </script>
+</head>
+<body>
+
+    <h2>CampusBite</h2>
+    <button onclick="toggleRules()">Canteen Rules</button>
+    <ul id="rules">
+        <li>Show your pass at the counter.</li>
+        <li>Collect your food on time.</li>
+        <li>Keep the tables clean.</li>
+    </ul>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu | CampusBite</title>
+    <link rel="stylesheet" href="../../assets/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="text-center py-3 bg-white border-bottom">
+        <img src="../../assets/images/logo.jpg" alt="CampusBite" width="340" class="img-fluid">
+        <p><strong>The VNRVJIET Campus Canteen</strong></p>
+        <nav class="nav justify-content-center">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="menu.html">Menu</a>
+            <a class="nav-link" href="order.html">Place Order</a>
+            <a class="nav-link" href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="container page">
+        <h1>CampusBite Food Menu</h1>
+        <p>Explore our fresh and affordable meals, snacks and beverages.</p>
+        <a href="#combo">View Combo Offers</a>
+        <div class="card p-3 mt-3">
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle">
+                    <caption>Today's Food Menu</caption>
+                    <thead class="table-success"><tr><th>S.No.</th><th>Food Item</th><th>Category</th><th>Type</th><th>Price</th></tr></thead>
+                    <tbody>
+                        <tr><td>1</td><td>Veg Meal</td><th rowspan="3" scope="rowgroup">Main Meals</th><td>Veg</td><td>₹80</td></tr>
+                        <tr><td>2</td><td>Hyderabadi Biryani</td><td>Non-Veg</td><td>₹120</td></tr>
+                        <tr><td>3</td><td>Paneer Rice Bowl</td><td>Veg</td><td>₹110</td></tr>
+                        <tr><td>4</td><td>Veg Sandwich</td><th rowspan="3" scope="rowgroup">Snacks</th><td>Veg</td><td>₹50</td></tr>
+                        <tr><td>5</td><td>Chicken Burger</td><td>Non-Veg</td><td>₹90</td></tr>
+                        <tr><td>6</td><td>French Fries</td><td>Veg</td><td>₹60</td></tr>
+                        <tr><td>7</td><td>Filter Coffee</td><th rowspan="3" scope="rowgroup">Beverages</th><td>Veg</td><td>₹20</td></tr>
+                        <tr><td>8</td><td>Cold Coffee</td><td>Veg</td><td>₹40</td></tr>
+                        <tr><td>9</td><td>Fresh Lime Soda</td><td>Veg</td><td>₹30</td></tr>
+                    </tbody>
+                    <tfoot><tr><th colspan="4">Total Menu Items</th><td>9</td></tr></tfoot>
+                </table>
+            </div>
+        </div>
+        <section class="home-grid card p-4 mt-3">
+            <div>
+                <h2 id="combo">Today's Combo Offer</h2>
+                <p>Chicken Burger + French Fries + Lime Soda</p>
+                <p>Original Price: <del>₹180</del></p>
+                <p>Offer Price: <mark>₹150</mark></p>
+                <a href="order.html" class="btn btn-primary">Place Your Order</a>
+            </div>
+            <div><h2>Menu Terms</h2><ul><li><strong>Veg:</strong> Food prepared without meat or fish.</li><li><strong>Combo:</strong> A combination of food items at a special price.</li></ul></div>
+        </section>
+    </main>
+
+    <footer><p>&copy; CampusBite | Classroom demo only</p></footer>
+
+</body>
+</html>

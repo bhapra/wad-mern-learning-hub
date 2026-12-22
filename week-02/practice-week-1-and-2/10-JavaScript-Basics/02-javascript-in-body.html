@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript inside body</title>
+</head>
+<body>
+
+    <h2 id="message">Hello</h2>
+    <button onclick="changeMessage()">Click Me</button>
+    <script>
+        function changeMessage() {
+            document.getElementById("message").textContent = "Welcome to CampusBite";
+        }
+    </script>
+
+</body>
+</html>

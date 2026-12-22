@@ -1,1 +1,0 @@
-Copy logo.jpg, canteen.jpg and biryani.jpg from your CampusBite project into this folder.

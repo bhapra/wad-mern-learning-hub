@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff6ec;
+    color: #333;
+    padding: 20px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1, legend {
+    color: #b84300;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid #f0c9a8;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* these boxes fill the full width of their field */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #b84300;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #8a3200;
+}
+
+header {
+    text-align: center;
+}
+
+/* the menu bar */
+nav {
+    background-color: #b84300;
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* one box for one label and its input */
+.field {
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+/* two fields side by side */
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+/* form on the left, pass on the right */
+.page {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.pass {
+    background-color: #b84300;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.mark {
+    background-color: white;
+    color: green;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+/* rules are closed first, they open slowly on click */
+#rules {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+#rules.show {
+    max-height: 200px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+dialog {
+    border: none;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+}
+
+/* small screens like mobile phones */
+@media (max-width: 700px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
+
+    .row {
+        display: block;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}

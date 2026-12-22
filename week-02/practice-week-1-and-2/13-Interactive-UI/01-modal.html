@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modal dialog</title>
+    <script>
+        function openPopup() {
+            document.getElementById("popup").showModal();
+        }
+
+        function closePopup() {
+            document.getElementById("popup").close();
+        }
+    </script>
+</head>
+<body>
+
+    <h2>CampusBite</h2>
+    <button onclick="openPopup()">Show Pass</button>
+    <dialog id="popup">
+        <h3>Your CampusBite Pass is ready!</h3>
+        <button onclick="closePopup()">Close</button>
+    </dialog>
+
+</body>
+</html>
