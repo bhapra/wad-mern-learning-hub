@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click and change</title>
+</head>
+<body>
+
+    <h2 id="msg">Hello</h2>
+    <button id="btn">Click me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("msg").textContent = "Welcome to CampusBite!";
+        }
+
+        document.getElementById("btn").addEventListener("click", changeText);
+    </script>
+
+</body>
+</html>

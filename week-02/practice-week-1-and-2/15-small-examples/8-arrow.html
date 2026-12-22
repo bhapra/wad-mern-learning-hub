@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usual function and arrow function</title>
+</head>
+<body>
+
+    <p id="one"></p>
+    <p id="two"></p>
+
+    <script>
+        // one biryani is 120 rupees
+        function getTotal(plates) {
+            return plates * 120;
+        }
+
+        const getTotalArrow = (plates) => plates * 120;
+
+        document.getElementById("one").textContent = "Usual function: " + getTotal(3);
+        document.getElementById("two").textContent = "Arrow function: " + getTotalArrow(3);
+    </script>
+
+</body>
+</html>

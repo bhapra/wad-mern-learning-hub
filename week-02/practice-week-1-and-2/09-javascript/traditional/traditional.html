@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusBite - Food Bill</title>
+
+    <script>
+        function calculateTotal() {
+
+            let quantity = document.getElementById("quantity").value;
+            let total = 120 * quantity;
+
+            document.getElementById("result").textContent = "Total: ₹" + total;
+
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>CampusBite - Food Bill</h2>
+
+    Hyderabadi Biryani - ₹120
+
+    <br><br>
+
+    Quantity:
+    <input type="number" id="quantity" value="1">
+
+    <button onclick="calculateTotal()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff6ec;
+    color: #333;
+    padding: 20px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1, legend {
+    color: #b84300;
+}
+
+fieldset {
+    background-color: white;
+    border: 1px solid #f0c9a8;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #b84300;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #8a3200;
+}
+
+header {
+    text-align: center;
+}
+
+/* the menu bar */
+nav {
+    background-color: #b84300;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* one box for one label and its input */
+.field {
+    margin-bottom: 15px;
+}

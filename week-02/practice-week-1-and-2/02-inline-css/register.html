@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBite - Student Registration</title>
+</head>
+<body style="font-family: Arial; background-color: #fff6ec;">
+
+    <header>
+        <div align="center">
+            <img src="../images/logo.jpg" alt="CampusBite" width="340">
+            <br>
+            <strong>The VNRVJIET Campus Canteen</strong>
+            <nav>
+                <p>
+                    <a href="../index.html">Home</a> |
+                    <a href="../menu.html">Menu</a> |
+                    <a href="../order.html">Place Order</a> |
+                    <a href="register.html">Register</a>
+                </p>
+            </nav>
+        </div>
+    </header>
+    <hr>
+
+    <main>
+        <h1 style="color: #b84300;">Student Registration</h1>
+        <p>Register once and get your own CampusBite Pass.</p>
+        <p><em>* indicates a required field.</em></p>
+
+        <form id="regForm" action="register.html" method="get">
+
+            <fieldset>
+                <legend><strong>Student Details</strong></legend>
+                <p>
+                    <label for="fullname" style="color: #b84300; font-weight: bold;">Full Name *</label><br>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="roll" style="color: #b84300; font-weight: bold;">Roll Number *</label><br>
+                    <input type="text" id="roll" name="roll" required>
+                </p>
+                <p>
+                    <label for="email" style="color: #b84300; font-weight: bold;">Email *</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="mobile" style="color: #b84300; font-weight: bold;">Mobile Number *</label><br>
+                    <input type="tel" id="mobile" name="mobile" required>
+                </p>
+                <p>
+                    <label for="department" style="color: #b84300; font-weight: bold;">Department *</label><br>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option>CSE</option>
+                        <option>IT</option>
+                        <option>ECE</option>
+                        <option>EEE</option>
+                        <option>Mechanical</option>
+                        <option>Civil</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="year" style="color: #b84300; font-weight: bold;">Year</label><br>
+                    <select id="year" name="year">
+                        <option>First Year</option>
+                        <option selected>Second Year</option>
+                        <option>Third Year</option>
+                        <option>Fourth Year</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>Food Choices</strong></legend>
+                <p>
+                    <label><input type="radio" name="foodType" value="Veg" checked> Veg</label>
+                    <label><input type="radio" name="foodType" value="Non-Veg"> Non-Veg</label>
+                </p>
+                <p>
+                    <label for="food" style="color: #b84300; font-weight: bold;">Favourite Food *</label><br>
+                    <select id="food" name="food" required>
+                        <option value="">Select Food Item</option>
+                        <option>Veg Meal</option>
+                        <option>Hyderabadi Biryani</option>
+                        <option>Paneer Rice Bowl</option>
+                        <option>Veg Sandwich</option>
+                        <option>Chicken Burger</option>
+                        <option>Filter Coffee</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>Password</strong></legend>
+                <p>
+                    <label for="password" style="color: #b84300; font-weight: bold;">Create Password *</label><br>
+                    <input type="password" id="password" name="password" required>
+                </p>
+                <p>
+                    <label for="confirm" style="color: #b84300; font-weight: bold;">Type Password Again *</label><br>
+                    <input type="password" id="confirm" name="confirm" required>
+                </p>
+            </fieldset>
+
+            <p>
+                <label><input type="checkbox" id="terms" name="terms" required> I agree to the canteen rules</label>
+            </p>
+
+            <button type="submit" style="background-color: #b84300; color: white; padding: 10px 24px;">Register</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+        <p><small>Classroom demo only. Use sample details, not your real password.</small></p>
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; CampusBite</p>
+    </footer>
+
+</body>
+</html>
