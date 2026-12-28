@@ -8,16 +8,14 @@ const form = document.getElementById("orderForm");
 async function loadFoodList() {
     try {
         const response = await fetch("menu.json");
-        if (!response.ok) {
-            throw new Error("Server said " + response.status);
-        }
         const dishes = await response.json();
 
-        // Show only the dishes that are available today
-        const available = dishes.filter((dish) => dish.available);
-        food.innerHTML += available
-            .map((dish) => `<option value="${dish.price}">${dish.name} - ₹${dish.price}</option>`)
-            .join("");
+        // Add only the dishes that are available today
+        dishes.forEach((dish) => {
+            if (dish.available === true) {
+                food.innerHTML += `<option value="${dish.price}">${dish.name} - ₹${dish.price}</option>`;
+            }
+        });
     } catch (error) {
         total.textContent = "Could not load the menu. Please refresh the page.";
     }

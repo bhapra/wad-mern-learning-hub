@@ -24,7 +24,7 @@ Suggested classroom route (60 minutes of demonstration):
           Menu and Place Order both change.
 Then students do the Lab 35 task (24-Lab-Task). 22 (weather) is optional.
 
-No internet in the lab? In 21-Public-API/recipes.js, 23-Integrated-Menu/discover.js
+No internet in the lab? In 21-Public-API/recipes.html, 23-Integrated-Menu/discover.js
 and 24-Lab-Task/category-explorer.js, swap the two API_URL lines. The sample
 JSON files then work offline.
 Public data: TheMealDB (recipes) and Open-Meteo (weather) need no sign-up or key.

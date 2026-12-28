@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather on campus</title>
+</head>
+<body>
+    <h1>Weather outside the canteen</h1>
+    <p>Live data from open-meteo.com. No sign-up or key needed.</p>
+
+    <h2 id="temp">--</h2>
+    <p id="tip">Loading weather...</p>
+
+<script>
+// Our college: latitude 17.54, longitude 78.38
+const WEATHER_URL = "https://api.open-meteo.com/v1/forecast?latitude=17.54&longitude=78.38&current=temperature_2m";
+
+async function loadWeather() {
+    try {
+        const response = await fetch(WEATHER_URL);
+        const data = await response.json();
+
+        // The temperature is inside data.current
+        const temp = data.current.temperature_2m;
+        document.getElementById("temp").textContent = temp + " °C on campus";
+
+        if (temp >= 30) {
+            document.getElementById("tip").textContent = "Hot day! Try a Cold Coffee.";
+        } else {
+            document.getElementById("tip").textContent = "Nice weather. Try a Filter Coffee.";
+        }
+    } catch (error) {
+        document.getElementById("tip").textContent = "Weather is not available right now.";
+    }
+}
+
+loadWeather();
+</script>
+</body>
+</html>

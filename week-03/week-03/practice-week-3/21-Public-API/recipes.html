@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discover recipes - public API</title>
+</head>
+<body>
+    <h1>Discover recipes</h1>
+    <p>Live data from a real public API: TheMealDB. No sign-up or key needed.</p>
+
+    <input id="word" value="chicken">
+    <button id="searchBtn">Search</button>
+
+    <p id="status"></p>
+    <div id="results"></div>
+
+<script>
+const API_URL = "https://www.themealdb.com/api/json/v1/1/search.php?s=";
+
+// No internet? Use the sample file instead (always the same 6 meals):
+// const API_URL = "meals-sample.json?s=";
+
+async function searchRecipes() {
+    const word = document.getElementById("word").value;
+    const status = document.getElementById("status");
+    const results = document.getElementById("results");
+
+    // 1. Loading
+    status.textContent = "Searching...";
+    results.innerHTML = "";
+
+    try {
+        const response = await fetch(API_URL + word);
+        const data = await response.json();
+
+        // Nothing found? The API sends "meals": null
+        if (data.meals === null) {
+            status.textContent = "No recipes found. Try another word.";
+            return;
+        }
+
+        // 2. Data: one picture and name for each meal
+        data.meals.forEach((meal) => {
+            results.innerHTML += `<p><img src="${meal.strMealThumb}" width="100"> ${meal.strMeal}</p>`;
+        });
+        status.textContent = data.meals.length + " recipes found.";
+    } catch (error) {
+        // 3. Error: no internet, or the API is down
+        status.textContent = "Could not load recipes. Check your internet.";
+    }
+}
+
+document.getElementById("searchBtn").addEventListener("click", searchRecipes);
+</script>
+</body>
+</html>

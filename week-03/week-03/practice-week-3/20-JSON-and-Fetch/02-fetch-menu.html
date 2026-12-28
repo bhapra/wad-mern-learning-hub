@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fetch the menu</title>
+</head>
+<body>
+    <h1>Today's Menu</h1>
+    <button id="goodBtn">Load menu.json</button>
+    <button id="badBtn">Load a file that does not exist</button>
+
+    <p id="status"></p>
+    <ul id="list"></ul>
+
+<script>
+async function loadMenu(fileName) {
+    const status = document.getElementById("status");
+    const list = document.getElementById("list");
+
+    // 1. Loading
+    status.textContent = "Loading menu...";
+    list.innerHTML = "";
+
+    try {
+        const response = await fetch(fileName);
+
+        // File not found (404)? fetch does not stop by itself, so we check
+        if (response.ok === false) {
+            status.textContent = "Menu file not found.";
+            return;
+        }
+
+        const dishes = await response.json();
+
+        // 2. Data: one line for each dish
+        dishes.forEach((dish) => {
+            list.innerHTML += `<li>${dish.name} - ₹${dish.price}</li>`;
+        });
+        status.textContent = dishes.length + " dishes loaded.";
+    } catch (error) {
+        // 3. Error: most often the page was not opened with Live Server
+        status.textContent = "Could not load the menu. Open this page with Live Server.";
+    }
+}
+
+document.getElementById("goodBtn").addEventListener("click", () => {
+    loadMenu("menu.json");
+});
+
+document.getElementById("badBtn").addEventListener("click", () => {
+    loadMenu("menuu.json");
+});
+
+loadMenu("menu.json");
+</script>
+</body>
+</html>

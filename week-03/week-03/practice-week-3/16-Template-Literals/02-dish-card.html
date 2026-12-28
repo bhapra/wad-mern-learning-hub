@@ -2,11 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Build a card with a template literal</title>
-    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
 </head>
-<body class="container py-4">
+<body>
     <h1>Today's special</h1>
     <div id="special"></div>
 
@@ -17,10 +15,10 @@ const type = "Veg";
 
 // Backticks can hold many lines of HTML
 const card = `
-    <div class="card p-3" style="max-width: 300px;">
+    <div>
         <h3>${dish}</h3>
         <p>${type}</p>
-        <p class="fw-bold">₹${price}</p>
+        <p><b>₹${price}</b></p>
     </div>
 `;
 

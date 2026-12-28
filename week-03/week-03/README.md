@@ -23,7 +23,7 @@ Lakshmi aunty changes the menu every morning. In Week 2 the dishes were typed in
 
 ## Submit
 
-- **Lab:** Lab 35 in `wad-labs-<rollno>/week-03/`, with screenshots of the cards and the error message.
+- **Lab:** Lab 35 in `wad-labs-<rollno>/week-03/`, with screenshots of the categories and the error message.
 - **Capstone:** your team repo → `weekly-tasks/week-03-es6-fetch/README.md`, your own feature.
 
 **Next week:** our own API with Node.js and Express.
