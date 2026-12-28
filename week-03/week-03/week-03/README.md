@@ -14,15 +14,16 @@ Lakshmi aunty changes the menu every morning. In Week 2 the dishes were typed in
 
 | Labs | You learn |
 |---|---|
-| 24–26 | Template literals, destructuring, spread, `map` / `filter` / `find` |
-| 27–29 | Promise, `async` / `await`, `try` / `catch`, JSON, `fetch` with loading and error messages |
-| 30–31 | Public APIs: TheMealDB recipes, Open-Meteo weather (optional) |
-| 32 | CampusBite: Menu and Order read one `menu.json`; new Discover page |
-| 33 | **Your lab task:** Food Category Explorer (`23-Lab-Task`) |
+| 24–25 | **Arrow functions from scratch:** one function written four ways, the four rules, arrows on clicks, timers and lists |
+| 26–28 | Template literals, destructuring, spread, `map` / `filter` / `find` |
+| 29–31 | Promise, `async` / `await`, `try` / `catch`, JSON, `fetch` with loading and error messages |
+| 32–33 | Public APIs: TheMealDB recipes, Open-Meteo weather (optional) |
+| 34 | CampusBite: Menu and Order read one `menu.json`; new Discover page |
+| 35 | **Your lab task:** Food Category Explorer (`24-Lab-Task`) |
 
 ## Submit
 
-- **Lab:** Lab 33 in `wad-labs-<rollno>/week-03/`, with screenshots of the cards and the error message.
+- **Lab:** Lab 35 in `wad-labs-<rollno>/week-03/`, with screenshots of the cards and the error message.
 - **Capstone:** your team repo → `weekly-tasks/week-03-es6-fetch/README.md`, your own feature.
 
 **Next week:** our own API with Node.js and Express.

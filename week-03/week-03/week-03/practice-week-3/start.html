@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusBite | Week 3 Practice</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #27332c; background: #f6f3ee; }
+header { background: #8f3600; color: white; padding: 32px 24px; }
+.wrap { max-width: 1000px; margin: auto; }
+h1 { margin: 8px 0; font-size: 2.1rem; }
+header p { margin: 8px 0 0; color: #ffeddc; line-height: 1.55; }
+main { padding: 22px 18px 60px; }
+.intro { background: #fff; border: 1px solid #e1d8ca; border-radius: 12px; padding: 18px 20px; margin-bottom: 20px; line-height: 1.55; }
+section { background: white; border: 1px solid #e1d8ca; border-radius: 12px; margin: 20px 0; overflow: hidden; }
+.section-head { padding: 18px 20px 14px; background: #fff8ed; border-bottom: 1px solid #ecdcc9; }
+.section-head h2 { margin: 8px 0; color: #8f3600; font-size: 1.35rem; }
+.section-head p { margin: 0; color: #555f57; line-height: 1.45; }
+.week { font-size: .78rem; color: #8f3600; font-weight: bold; letter-spacing: .08em; }
+ol { margin: 0; padding: 0 18px 0 44px; }
+li { padding: 13px 0; border-bottom: 1px solid #eee7df; }
+li:last-child { border-bottom: none; }
+li a { color: #125a3c; font-weight: bold; text-decoration: none; }
+li a:hover { text-decoration: underline; }
+li p { margin: 5px 0 0; color: #536057; font-size: .94rem; line-height: 1.4; }
+.level { display: inline-block; border-radius: 4px; padding: 3px 6px; font-size: .71rem; margin-left: 6px; font-weight: bold; }
+.core { background: #e2f2e4; color: #1a6338; }
+.practice { background: #f7e5cc; color: #83521a; }
+.extend { background: #e8e9f4; color: #424675; }
+footer { color: #536057; text-align: center; padding: 10px; }
+.jump { display: flex; flex-wrap: wrap; gap: 12px; }
+.jump a { color: #125a3c; font-weight: bold; }
+.quick { display:grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap:8px; }
+.quick a { display:block; background:#f8f5ef; border:1px solid #e7ddd0; color:#125a3c; border-radius:6px; padding:10px; text-decoration:none; font-weight:bold; font-size:.9rem; }
+.quick a:hover { background:#e9f3e9; }
+.quick span { color:#8f3600; margin-right:4px; font-size:.8rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><strong>VNRVJIET · WAD</strong><h1>CampusBite Classroom Practice</h1><p>Week 3: ES6+ JavaScript and the Fetch API</p></div></header>
+<main class="wrap">
+<div class="intro"><b>Start here.</b> Open this page with <b>Live Server</b>. This week it is a must: fetch does not work if you double-click a file. Click any lab to open it in a new tab, and open the same file in VS Code to read the code. <b>Core</b> = do in class; <b>Practice</b> = do on your own; <b>Extend</b> = everything together. Labs 32, 33, 34 (Discover) and 35 need the internet.</div>
+<div class="intro"><h2 style="margin:0 0 6px;color:#8f3600;">The story this week</h2><p style="margin:0">Every morning Lakshmi aunty changes the menu: Masala Dosa is new, Biryani is sold out, Filter Coffee is now ₹25. In Week 2 the dishes were typed into the Menu page and the Order page by hand. This week the menu becomes <b>data</b>, JavaScript <b>builds the page</b>, the data moves into <b>one file</b>, and finally we read <b>live data from the internet</b>.</p></div>
+<div class="intro"><h2 style="margin:0 0 6px;color:#8f3600;">Classroom route</h2><p style="margin:0 0 12px">Open these in order in the live session.</p><div class="quick"><a href="15-Arrow-Functions/01-four-ways.html" target="_blank" rel="noopener"><span>01</span> Arrow functions</a><a href="15-Arrow-Functions/02-arrow-rules.html" target="_blank" rel="noopener"><span>02</span> Arrow rules</a><a href="15-Arrow-Functions/03-arrows-everywhere.html" target="_blank" rel="noopener"><span>03</span> Arrows everywhere</a><a href="16-Template-Literals/01-plus-vs-template.html" target="_blank" rel="noopener"><span>04</span> Template literals</a><a href="17-Destructuring-and-Spread/01-destructuring.html" target="_blank" rel="noopener"><span>05</span> Destructuring</a><a href="17-Destructuring-and-Spread/02-spread.html" target="_blank" rel="noopener"><span>06</span> Spread</a><a href="18-Map-Filter-Find/budget.html" target="_blank" rel="noopener"><span>07</span> Budget: map, filter, find</a><a href="19-Async-Await/token.html" target="_blank" rel="noopener"><span>08</span> Kitchen token</a><a href="20-JSON-and-Fetch/02-fetch-menu.html" target="_blank" rel="noopener"><span>09</span> Fetch the menu</a><a href="21-Public-API/recipes.html" target="_blank" rel="noopener"><span>10</span> Public API</a><a href="23-Integrated-Menu/menu.html" target="_blank" rel="noopener"><span>11</span> CampusBite Menu</a><a href="23-Integrated-Menu/order.html" target="_blank" rel="noopener"><span>12</span> CampusBite Order</a></div></div>
+<h2>All labs</h2>
+<section><div class="section-head"><span class="week">WEEK 3 · PART A</span><h2>Modern JavaScript</h2><p>Arrow functions first, then shorter and clearer code.</p></div><ol><li><a href="15-Arrow-Functions/01-four-ways.html" target="_blank" rel="noopener">Lab 24 · Arrow functions: one function, four ways</a> <span class="level core">Core</span><p>From function to a one-line arrow</p></li><li><a href="15-Arrow-Functions/02-arrow-rules.html" target="_blank" rel="noopener">Lab 24 · Arrow functions: the four rules</a> <span class="level core">Core</span><p>No input, one input, two inputs, many lines</p></li><li><a href="15-Arrow-Functions/03-arrows-everywhere.html" target="_blank" rel="noopener">Lab 25 · Arrow functions everywhere</a> <span class="level core">Core</span><p>On a click, with a timer, with a list</p></li><li><a href="16-Template-Literals/01-plus-vs-template.html" target="_blank" rel="noopener">Lab 26 · Template literals</a> <span class="level core">Core</span><p>Backticks and ${ } instead of +</p></li><li><a href="16-Template-Literals/02-dish-card.html" target="_blank" rel="noopener">Lab 26 · A dish card from a template</a> <span class="level core">Core</span><p>Many lines of HTML in one string</p></li><li><a href="17-Destructuring-and-Spread/01-destructuring.html" target="_blank" rel="noopener">Lab 27 · Destructuring</a> <span class="level core">Core</span><p>Take name and price out in one line</p></li><li><a href="17-Destructuring-and-Spread/02-spread.html" target="_blank" rel="noopener">Lab 27 · Spread</a> <span class="level core">Core</span><p>Copy a list or a dish, then change the copy</p></li><li><a href="18-Map-Filter-Find/budget.html" target="_blank" rel="noopener">Lab 28 · Food within your budget</a> <span class="level core">Core</span><p>filter by budget, map to cards, find by name</p></li></ol></section>
+<section><div class="section-head"><span class="week">WEEK 3 · PART B</span><h2>Waiting for data</h2><p>JavaScript does not stop and wait. We learn how to wait properly.</p></div><ol><li><a href="19-Async-Await/token.html" target="_blank" rel="noopener">Lab 29 · The kitchen token</a> <span class="level core">Core</span><p>Promise, async, await, try and catch</p></li><li><a href="20-JSON-and-Fetch/01-object-and-json.html" target="_blank" rel="noopener">Lab 30 · Object and JSON</a> <span class="level core">Core</span><p>JSON.stringify and JSON.parse</p></li><li><a href="20-JSON-and-Fetch/02-fetch-menu.html" target="_blank" rel="noopener">Lab 31 · Fetch the menu</a> <span class="level core">Core</span><p>fetch menu.json: loading, data, error</p></li></ol></section>
+<section><div class="section-head"><span class="week">WEEK 3 · PART C</span><h2>Live data from the internet</h2><p>Real public APIs, then everything together in CampusBite.</p></div><ol><li><a href="21-Public-API/recipes.html" target="_blank" rel="noopener">Lab 32 · Discover recipes: a public API</a> <span class="level core">Core</span><p>TheMealDB search: cards, no matches, errors</p></li><li><a href="22-Weather-API/weather.html" target="_blank" rel="noopener">Lab 33 · Weather outside the canteen</a> <span class="level practice">Practice</span><p>Open-Meteo live temperature (optional)</p></li><li><a href="23-Integrated-Menu/menu.html" target="_blank" rel="noopener">Lab 34 · CampusBite, Week 3: Menu</a> <span class="level extend">Extend</span><p>Menu loads menu.json: filters, search, sold out</p></li><li><a href="23-Integrated-Menu/order.html" target="_blank" rel="noopener">Lab 34 · CampusBite, Week 3: Place Order</a> <span class="level extend">Extend</span><p>The food list comes from the same menu.json</p></li><li><a href="23-Integrated-Menu/discover.html" target="_blank" rel="noopener">Lab 34 · CampusBite, Week 3: Discover</a> <span class="level extend">Extend</span><p>Lab 32's code inside the CampusBite site</p></li><li><a href="24-Lab-Task/category-explorer.html" target="_blank" rel="noopener">Lab 35 · Lab task: Food Category Explorer</a> <span class="level practice">Practice</span><p>Your syllabus experiment: 5 TODOs</p></li></ol></section>
+
+</main>
+<footer>CampusBite · Week 3 · Classroom demo only. Practice data only; no order is placed anywhere.</footer>
+</body>
+</html>

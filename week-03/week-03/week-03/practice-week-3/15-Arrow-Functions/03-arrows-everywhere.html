@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow functions everywhere</title>
+</head>
+<body>
+    <h1>Arrow functions everywhere</h1>
+
+    <h3>1. On a button click</h3>
+    <button id="offerBtn" type="button">Show today's offer</button>
+    <p id="offer"></p>
+
+    <h3>2. With a timer</h3>
+    <button id="tokenBtn" type="button">Get token</button>
+    <p id="token"></p>
+
+    <h3>3. With a list</h3>
+    <ul id="list"></ul>
+
+<script>
+// 1. The arrow function runs when the button is clicked
+document.getElementById("offerBtn").addEventListener("click", () => {
+    document.getElementById("offer").textContent = "Veg Meal + Cold Coffee for ₹110";
+});
+
+// 2. The arrow function runs after 2000 milliseconds (2 seconds)
+document.getElementById("tokenBtn").addEventListener("click", () => {
+    document.getElementById("token").textContent = "Please wait...";
+    setTimeout(() => {
+        document.getElementById("token").textContent = "Token 101 is ready!";
+    }, 2000);
+});
+
+// 3. The arrow function runs once for every dish in the list
+const dishes = ["Veg Meal", "Masala Dosa", "Cold Coffee"];
+dishes.forEach((dish) => {
+    document.getElementById("list").innerHTML += "<li>" + dish + "</li>";
+});
+</script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-// Lab 33 task: complete the 5 TODOs. Lab 30 (20-Public-API/recipes.js) shows the same pattern.
+// Lab 35 task: complete the 5 TODOs. Lab 32 (21-Public-API/recipes.js) shows the same pattern.
 
 const API_URL = "https://www.themealdb.com/api/json/v1/1/categories.php";
 

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow functions: the rules</title>
+</head>
+<body>
+    <h1>Arrow function rules</h1>
+    <p id="rule1"></p>
+    <p id="rule2"></p>
+    <p id="rule3"></p>
+    <p id="rule4"></p>
+
+<script>
+// Rule 1: no inputs? Write empty brackets ()
+const greet = () => "Welcome to CampusBite!";
+
+// Rule 2: one input. The brackets are kept, to keep it clear.
+const addParcelCharge = (price) => price + 10;
+
+// Rule 3: two or more inputs, separated by commas
+const bill = (price, quantity) => price * quantity;
+
+// Rule 4: many lines? Use { } and write return yourself
+const tokenMessage = (dish, token) => {
+    const time = "10 minutes";
+    return "Token " + token + ": your " + dish + " will be ready in " + time + ".";
+};
+
+document.getElementById("rule1").textContent = "Rule 1: " + greet();
+document.getElementById("rule2").textContent = "Rule 2: Biryani parcel costs ₹" + addParcelCharge(120);
+document.getElementById("rule3").textContent = "Rule 3: 3 coffees cost ₹" + bill(25, 3);
+document.getElementById("rule4").textContent = "Rule 4: " + tokenMessage("Masala Dosa", 101);
+</script>
+</body>
+</html>

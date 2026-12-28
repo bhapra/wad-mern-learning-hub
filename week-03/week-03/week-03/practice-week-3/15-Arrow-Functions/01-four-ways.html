@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow functions: one function, four ways</title>
+</head>
+<body>
+    <h1>One function, four ways</h1>
+    <p>All four work out the bill for 2 Veg Meals at ₹80.</p>
+    <p id="way1"></p>
+    <p id="way2"></p>
+    <p id="way3"></p>
+    <p id="way4"></p>
+
+<script>
+// Way 1: a normal function (Week 2)
+function billOne(price, quantity) {
+    return price * quantity;
+}
+
+// Way 2: a function stored in a variable
+const billTwo = function (price, quantity) {
+    return price * quantity;
+};
+
+// Way 3: an ARROW function.
+// Remove the word function. Put => after the brackets.
+const billThree = (price, quantity) => {
+    return price * quantity;
+};
+
+// Way 4: a SHORT arrow function.
+// Only one line? Remove { } and return.
+const billFour = (price, quantity) => price * quantity;
+
+document.getElementById("way1").textContent = "Way 1, normal function: ₹" + billOne(80, 2);
+document.getElementById("way2").textContent = "Way 2, function in a variable: ₹" + billTwo(80, 2);
+document.getElementById("way3").textContent = "Way 3, arrow function: ₹" + billThree(80, 2);
+document.getElementById("way4").textContent = "Way 4, short arrow function: ₹" + billFour(80, 2);
+</script>
+</body>
+</html>
