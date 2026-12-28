@@ -1,0 +1,12 @@
+[
+    { "id": 1, "name": "Veg Meal", "category": "Main Meals", "type": "Veg", "price": 80, "available": true },
+    { "id": 2, "name": "Hyderabadi Biryani", "category": "Main Meals", "type": "Non-Veg", "price": 120, "available": false },
+    { "id": 3, "name": "Paneer Rice Bowl", "category": "Main Meals", "type": "Veg", "price": 110, "available": true },
+    { "id": 4, "name": "Veg Sandwich", "category": "Snacks", "type": "Veg", "price": 50, "available": true },
+    { "id": 5, "name": "Chicken Burger", "category": "Snacks", "type": "Non-Veg", "price": 90, "available": true },
+    { "id": 6, "name": "French Fries", "category": "Snacks", "type": "Veg", "price": 60, "available": true },
+    { "id": 7, "name": "Masala Dosa", "category": "Snacks", "type": "Veg", "price": 45, "available": true },
+    { "id": 8, "name": "Filter Coffee", "category": "Beverages", "type": "Veg", "price": 25, "available": true },
+    { "id": 9, "name": "Cold Coffee", "category": "Beverages", "type": "Veg", "price": 40, "available": true },
+    { "id": 10, "name": "Fresh Lime Soda", "category": "Beverages", "type": "Veg", "price": 30, "available": true }
+]

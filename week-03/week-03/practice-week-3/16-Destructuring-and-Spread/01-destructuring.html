@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring</title>
+</head>
+<body>
+    <h1>Destructuring</h1>
+    <p id="oldWay"></p>
+    <p id="newWay"></p>
+    <ul id="list"></ul>
+
+<script>
+const dish = { name: "Cold Coffee", price: 40, type: "Veg" };
+
+// Old way: one line for each value
+const oldName = dish.name;
+const oldPrice = dish.price;
+
+// New way: take out name and price in one line
+const { name, price } = dish;
+
+document.getElementById("oldWay").textContent = "Old way: " + oldName + " - ₹" + oldPrice;
+document.getElementById("newWay").textContent = `New way: ${name} - ₹${price}`;
+
+// Inside a function: take out only what the function needs
+const describe = ({ name, price, type }) => `${name} (${type}) - ₹${price}`;
+
+const burger = { name: "Chicken Burger", price: 90, type: "Non-Veg" };
+document.getElementById("list").innerHTML = `
+    <li>${describe(dish)}</li>
+    <li>${describe(burger)}</li>
+`;
+</script>
+</body>
+</html>

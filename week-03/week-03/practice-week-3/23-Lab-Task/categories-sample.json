@@ -1,0 +1,8 @@
+{
+    "categories": [
+        { "idCategory": "1", "strCategory": "Vegetarian", "strCategoryThumb": "../assets/images/canteen.jpg", "strCategoryDescription": "Meals without meat." },
+        { "idCategory": "2", "strCategory": "Chicken", "strCategoryThumb": "../assets/images/biryani.jpg", "strCategoryDescription": "Meals made with chicken." },
+        { "idCategory": "3", "strCategory": "Breakfast", "strCategoryThumb": "../assets/images/canteen.jpg", "strCategoryDescription": "Meals to start the day." },
+        { "idCategory": "4", "strCategory": "Dessert", "strCategoryThumb": "../assets/images/canteen.jpg", "strCategoryDescription": "Something sweet after lunch." }
+    ]
+}

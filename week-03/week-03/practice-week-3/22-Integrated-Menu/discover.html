@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discover | CampusBite</title>
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="text-center py-3 bg-white border-bottom">
+        <img src="../assets/images/logo.jpg" alt="CampusBite" width="340" class="img-fluid">
+        <p><strong>The VNRVJIET Campus Canteen</strong></p>
+        <nav class="nav justify-content-center">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="menu.html">Menu</a>
+            <a class="nav-link" href="order.html">Place Order</a>
+            <a class="nav-link" href="register.html">Register</a>
+            <a class="nav-link" href="discover.html">Discover</a>
+        </nav>
+    </header>
+
+    <main class="container page">
+        <h1>Discover new recipes</h1>
+        <p>Ideas for the canteen from a public recipe API (TheMealDB). These are not on today's menu.</p>
+
+        <form id="searchForm" class="d-flex gap-2 mb-3">
+            <input id="term" class="form-control w-auto" value="paneer">
+            <button class="btn btn-success" id="searchBtn">Search</button>
+        </form>
+
+        <p id="status"></p>
+        <div class="row" id="results"></div>
+    </main>
+
+    <footer><p>&copy; CampusBite | Classroom demo only</p></footer>
+
+    <script src="discover.js"></script>
+</body>
+</html>

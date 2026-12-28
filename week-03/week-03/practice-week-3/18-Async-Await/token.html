@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The kitchen token</title>
+    <style>
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>The kitchen token</h1>
+    <button id="mealBtn" type="button">Order Veg Meal</button>
+    <button id="biryaniBtn" type="button">Order Biryani</button>
+    <p id="status"></p>
+    <p id="meanwhile"></p>
+
+<script>
+// The kitchen takes 2 seconds. It gives a PROMISE now (your token)
+// and the answer later. Biryani is sold out today, so that one fails.
+function prepareOrder(dish) {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            if (dish === "Biryani") {
+                reject(new Error("Sorry, Biryani is sold out."));
+            } else {
+                resolve(`${dish} is ready. Collect it at the counter!`);
+            }
+        }, 2000);
+    });
+}
+
+// async lets us use await inside this function
+async function placeOrder(dish) {
+    const status = document.getElementById("status");
+    status.className = "";
+    status.textContent = "Token 101: preparing...";
+
+    try {
+        // await = wait here for the answer. The rest of the page keeps working.
+        const message = await prepareOrder(dish);
+        status.textContent = message;
+    } catch (error) {
+        // If the promise fails, we come here instead
+        status.textContent = error.message;
+        status.className = "error";
+    }
+}
+
+document.getElementById("mealBtn").addEventListener("click", () => {
+    placeOrder("Veg Meal");
+    // This line runs at once. It does not wait for the kitchen.
+    document.getElementById("meanwhile").textContent = "Meanwhile, you can chat with friends.";
+});
+document.getElementById("biryaniBtn").addEventListener("click", () => placeOrder("Biryani"));
+</script>
+</body>
+</html>

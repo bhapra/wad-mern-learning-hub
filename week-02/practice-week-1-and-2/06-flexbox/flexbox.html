@@ -2,26 +2,35 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flexbox</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusBite - Flexbox</title>
+
     <style>
-        .row {
+        .container {
             display: flex;
+            flex-direction: row;
             gap: 20px;
         }
 
-        .field {
-            flex: 1;
-            border: 2px solid brown;
-            padding: 10px;
+        .item {
+            background-color: moccasin;
+            padding: 20px;
+            border: 1px solid brown;
         }
     </style>
 </head>
+
 <body>
 
-    <div class="row">
-        <div class="field">Full Name</div>
-        <div class="field">Roll Number</div>
+    <h2>CampusBite Menu - Flexbox</h2>
+
+    <div class="container">
+        <div class="item">Biryani</div>
+        <div class="item">Burger</div>
+        <div class="item">Coffee</div>
+        <div class="item">Sandwich</div>
+        <div class="item">Veg Meal</div>
+        <div class="item">French Fries</div>
     </div>
 
 </body>

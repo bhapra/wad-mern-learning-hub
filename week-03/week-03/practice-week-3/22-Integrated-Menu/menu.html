@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu | CampusBite</title>
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="text-center py-3 bg-white border-bottom">
+        <img src="../assets/images/logo.jpg" alt="CampusBite" width="340" class="img-fluid">
+        <p><strong>The VNRVJIET Campus Canteen</strong></p>
+        <nav class="nav justify-content-center">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="menu.html">Menu</a>
+            <a class="nav-link" href="order.html">Place Order</a>
+            <a class="nav-link" href="register.html">Register</a>
+            <a class="nav-link" href="discover.html">Discover</a>
+        </nav>
+    </header>
+
+    <main class="container page">
+        <h1>CampusBite Food Menu</h1>
+
+        <!-- Search and filter -->
+        <div class="d-flex flex-wrap gap-2 mb-3">
+            <input id="search" class="form-control w-auto" placeholder="Search a dish">
+            <button class="btn btn-outline-success" id="allBtn">All</button>
+            <button class="btn btn-outline-success" id="vegBtn">Veg</button>
+            <button class="btn btn-outline-success" id="nonVegBtn">Non-Veg</button>
+        </div>
+
+        <!-- Loading, data or error -->
+        <p id="status"></p>
+        <div class="row" id="menu"></div>
+    </main>
+
+    <footer><p>&copy; CampusBite | Classroom demo only</p></footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>

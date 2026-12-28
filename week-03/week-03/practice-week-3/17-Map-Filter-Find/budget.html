@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food within your budget</title>
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+</head>
+<body class="container py-4">
+    <h1>Food within your budget</h1>
+
+    <label for="budget">My budget:</label>
+    <select id="budget" class="form-select w-auto d-inline-block">
+        <option value="50">₹50</option>
+        <option value="80" selected>₹80</option>
+        <option value="120">₹120</option>
+    </select>
+
+    <div class="row mt-3" id="menu"></div>
+
+    <h4>Find a dish</h4>
+    <input id="search" class="form-control w-auto d-inline-block" value="Masala Dosa">
+    <button class="btn btn-success" id="findBtn">Find price</button>
+    <p id="result" class="mt-2"></p>
+
+<script>
+const dishes = [
+    { name: "Veg Meal", type: "Veg", price: 80 },
+    { name: "Hyderabadi Biryani", type: "Non-Veg", price: 120 },
+    { name: "Veg Sandwich", type: "Veg", price: 50 },
+    { name: "Chicken Burger", type: "Non-Veg", price: 90 },
+    { name: "Masala Dosa", type: "Veg", price: 45 },
+    { name: "Cold Coffee", type: "Veg", price: 40 }
+];
+
+// map: make one card (HTML text) for each dish
+const makeCard = (dish) => `
+    <div class="col-md-4 mb-3">
+        <div class="card p-3">
+            <h5>${dish.name}</h5>
+            <p class="mb-0">${dish.type} - <b>₹${dish.price}</b></p>
+        </div>
+    </div>
+`;
+
+function showMenu() {
+    const budget = Number(document.getElementById("budget").value);
+
+    // filter: keep only the dishes we can pay for
+    const affordable = dishes.filter((dish) => dish.price <= budget);
+
+    document.getElementById("menu").innerHTML = affordable.map(makeCard).join("");
+}
+
+// find: get the FIRST dish with this name, or undefined
+document.getElementById("findBtn").addEventListener("click", () => {
+    const wanted = document.getElementById("search").value;
+    const dish = dishes.find((item) => item.name === wanted);
+
+    if (dish) {
+        document.getElementById("result").textContent = `${dish.name} costs ₹${dish.price}`;
+    } else {
+        document.getElementById("result").textContent = "Sorry, not on the menu.";
+    }
+});
+
+document.getElementById("budget").addEventListener("change", showMenu);
+showMenu();
+</script>
+</body>
+</html>

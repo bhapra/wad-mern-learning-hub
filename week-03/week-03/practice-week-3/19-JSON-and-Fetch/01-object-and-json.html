@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object and JSON</title>
+</head>
+<body>
+    <h1>Object and JSON</h1>
+    <p id="text"></p>
+    <p id="back"></p>
+    <p>Now open <a href="menu.json">menu.json</a> in the browser: the whole menu, as JSON text.</p>
+
+<script>
+const dish = { name: "Masala Dosa", price: 45, available: true };
+
+// Object -> JSON text (to save it or send it)
+const jsonText = JSON.stringify(dish);
+
+// JSON text -> object again (to use it in code)
+const backToObject = JSON.parse(jsonText);
+
+document.getElementById("text").textContent = "JSON text: " + jsonText;
+document.getElementById("back").textContent = "Back to an object. Its name is: " + backToObject.name;
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread</title>
+</head>
+<body>
+    <h1>Spread</h1>
+    <p id="old"></p>
+    <p id="new"></p>
+    <p id="normal"></p>
+    <p id="offer"></p>
+
+<script>
+// 1. Spread with a list: copy it, then add one more
+const snacks = ["Veg Sandwich", "French Fries"];
+const newSnacks = [...snacks, "Masala Dosa"];
+
+document.getElementById("old").textContent = "Old snacks: " + snacks.join(", ");
+document.getElementById("new").textContent = "New snacks: " + newSnacks.join(", ");
+
+// 2. Spread with an object: copy it, then change only the price
+const meal = { name: "Veg Meal", price: 80, type: "Veg" };
+const offerMeal = { ...meal, price: 70 };
+
+document.getElementById("normal").textContent = `Normal: ${meal.name} - ₹${meal.price}`;
+document.getElementById("offer").textContent = `Friday offer: ${offerMeal.name} - ₹${offerMeal.price}`;
+</script>
+</body>
+</html>

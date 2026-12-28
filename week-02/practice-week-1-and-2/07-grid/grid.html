@@ -2,26 +2,36 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grid</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusBite - Grid</title>
+
     <style>
-        .page {
+        .container {
             display: grid;
             grid-template-columns: 2fr 1fr;
             gap: 20px;
         }
 
-        .page div {
-            border: 2px solid brown;
-            padding: 30px;
+        .item {
+            background-color: moccasin;
+            padding: 20px;
+            border: 1px solid brown;
+			margin: 45px;
         }
     </style>
 </head>
+
 <body>
 
-    <div class="page">
-        <div>Form</div>
-        <div>Pass</div>
+    <h2>CampusBite Menu - Grid</h2>
+
+    <div class="container">
+        <div class="item">Biryani</div>
+        <div class="item">Burger</div>
+        <div class="item">Coffee</div>
+        <div class="item">Sandwich</div>
+        <div class="item">Veg Meal</div>
+        <div class="item">French Fries</div>
     </div>
 
 </body>

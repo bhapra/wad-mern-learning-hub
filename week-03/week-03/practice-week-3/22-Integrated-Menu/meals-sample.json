@@ -1,0 +1,10 @@
+{
+    "meals": [
+        { "idMeal": "1", "strMeal": "Chicken Handi", "strCategory": "Chicken", "strArea": "Indian", "strMealThumb": "../assets/images/biryani.jpg" },
+        { "idMeal": "2", "strMeal": "Chicken Biryani", "strCategory": "Chicken", "strArea": "Indian", "strMealThumb": "../assets/images/biryani.jpg" },
+        { "idMeal": "3", "strMeal": "Dal Fry", "strCategory": "Vegetarian", "strArea": "Indian", "strMealThumb": "../assets/images/canteen.jpg" },
+        { "idMeal": "4", "strMeal": "Matar Paneer", "strCategory": "Vegetarian", "strArea": "Indian", "strMealThumb": "../assets/images/canteen.jpg" },
+        { "idMeal": "5", "strMeal": "Kung Pao Chicken", "strCategory": "Chicken", "strArea": "Chinese", "strMealThumb": "../assets/images/biryani.jpg" },
+        { "idMeal": "6", "strMeal": "Pancakes", "strCategory": "Dessert", "strArea": "American", "strMealThumb": "../assets/images/canteen.jpg" }
+    ]
+}

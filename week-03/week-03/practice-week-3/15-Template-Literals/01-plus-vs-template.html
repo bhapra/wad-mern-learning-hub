@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template literals</title>
+</head>
+<body>
+    <h1>Template literals</h1>
+    <p id="oldWay"></p>
+    <p id="newWay"></p>
+    <p id="bill"></p>
+
+<script>
+const dish = "Veg Meal";
+const price = 80;
+
+// Old way: join pieces with +
+const oldWay = "Old way: " + dish + " costs ₹" + price + " today.";
+
+// New way: one sentence inside backticks. ${ } puts a value inside.
+const newWay = `New way: ${dish} costs ₹${price} today.`;
+
+// You can do maths inside ${ }
+const bill = `Bill for 2 plates: ₹${price * 2}`;
+
+document.getElementById("oldWay").textContent = oldWay;
+document.getElementById("newWay").textContent = newWay;
+document.getElementById("bill").textContent = bill;
+</script>
+</body>
+</html>
