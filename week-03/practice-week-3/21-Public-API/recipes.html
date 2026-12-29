@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Discover recipes - public API</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        input, button { padding: 8px; font-size: 16px; }
+        .card { display: inline-block; width: 180px; margin: 8px; vertical-align: top; }
+        .card img { width: 100%; border-radius: 8px; }
+        .card h3 { font-size: 16px; margin: 6px 0 2px; }
+        .card p { margin: 0; color: #666; }
+    </style>
 </head>
 <body>
     <h1>Discover recipes</h1>
@@ -39,9 +47,15 @@ async function searchRecipes() {
             return;
         }
 
-        // 2. Data: one picture and name for each meal
+        // 2. Data: one card for each meal
         data.meals.forEach((meal) => {
-            results.innerHTML += `<p><img src="${meal.strMealThumb}" width="100"> ${meal.strMeal}</p>`;
+            const { strMeal, strMealThumb, strArea } = meal;   // destructuring
+            results.innerHTML += `
+                <div class="card">
+                    <img src="${strMealThumb}">
+                    <h3>${strMeal}</h3>
+                    <p>${strArea} dish</p>
+                </div>`;
         });
         status.textContent = data.meals.length + " recipes found.";
     } catch (error) {

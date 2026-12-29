@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Why do we need await?</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; max-width: 760px; }
+        .box { border: 2px solid #ddd; border-radius: 10px; padding: 16px; margin: 16px 0; }
+        .result { font-size: 20px; font-weight: bold; }
+        button { padding: 8px 14px; font-size: 16px; }
+    </style>
+</head>
+<body>
+    <h1>Why do we need await?</h1>
+    <p>The kitchen takes 2 seconds to make the food. Click each button and compare.</p>
+
+    <div class="box">
+        <h2>1. Without await</h2>
+        <button id="withoutBtn">Order without await</button>
+        <p class="result" id="withoutResult"></p>
+        <p>We got the <b>token</b> (a Promise), not the food. We did not wait.</p>
+    </div>
+
+    <div class="box">
+        <h2>2. With await</h2>
+        <button id="withBtn">Order with await</button>
+        <p class="result" id="withResult"></p>
+        <p>We waited for the food. Then we showed it.</p>
+    </div>
+
+<script>
+// The kitchen: gives a token (Promise) now, and the food after 2 seconds
+const prepareOrder = (dish) => {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve(`${dish} is ready!`);
+        }, 2000);
+    });
+};
+
+// 1. WITHOUT await: we show the token straight away
+document.getElementById("withoutBtn").addEventListener("click", () => {
+    const food = prepareOrder("Veg Meal");                 // no await
+    document.getElementById("withoutResult").textContent = food;   // shows [object Promise]
+});
+
+// 2. WITH await: we wait for the food, then show it
+// await works only inside an async function
+document.getElementById("withBtn").addEventListener("click", async () => {
+    const result = document.getElementById("withResult");
+    result.textContent = "Token 101: preparing...";        // loading state
+
+    const food = await prepareOrder("Veg Meal");           // wait here (2 seconds)
+    result.textContent = food;                             // shows: Veg Meal is ready!
+});
+
+// fetch works the same way:
+//   const response = await fetch(url);     wait for the reply
+//   const data = await response.json();    wait for the JSON to be read
+</script>
+</body>
+</html>
