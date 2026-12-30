@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>map</title>
+</head>
+<body>
+    <h1>map: change every one</h1>
+    <p>Press F12 and open the Console.</p>
+
+<script>
+const prices = [80, 45, 40, 120];
+
+// Example 1: ₹5 off every price
+const offer = prices.map((p) => p - 5);
+console.log(offer);        // [75, 40, 35, 115]
+
+// Example 2: double every price
+const double = prices.map((p) => p * 2);
+console.log(double);       // [160, 90, 80, 240]
+
+// Your turn
+// M1: add ₹10 to every price        answer: [90, 55, 50, 130]
+// M2: make every price half         answer: [40, 22.5, 20, 60]
+</script>
+</body>
+</html>

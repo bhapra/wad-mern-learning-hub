@@ -80,27 +80,84 @@ const meal = { name: "Veg Meal", price: 80 };
 const offerMeal = { ...meal, price: 70 };         // { name: "Veg Meal", price: 70 }
 ```
 
-### 2.5 map, filter, find
+### 2.5 filter, map, find
 
-They loop over a list for you.
+They loop over a list for you, so you don't write a `for` loop.
 
 ```js
 const dishes = [
-    { name: "Veg Meal", price: 80 },
-    { name: "Masala Dosa", price: 45 },
-    { name: "Cold Coffee", price: 40 }
+    { name: "Veg Meal",    type: "Veg", price: 80 },
+    { name: "Masala Dosa", type: "Veg", price: 45 },
+    { name: "Cold Coffee", type: "Veg", price: 40 }
 ];
-
-const cheap = dishes.filter((d) => d.price <= 50);       // 2 dishes
-const names = dishes.map((d) => d.name);                 // ["Veg Meal", "Masala Dosa", "Cold Coffee"]
-const dosa  = dishes.find((d) => d.name === "Masala Dosa");  // one dish
 ```
 
-| Method | Gives back |
-|---|---|
-| `filter` | A shorter list (only the items that pass the test) |
-| `map` | A new list of the same length (every item changed) |
-| `find` | One item, or `undefined` |
+**filter: the sieve (keep only some)**
+
+The story: "I have only ₹50. What can I buy?"
+
+```js
+const cheap = dishes.filter((d) => d.price <= 50);
+// Masala Dosa, Cold Coffee
+```
+
+```
+Veg Meal ₹80      ✗ out
+Masala Dosa ₹45   ✓ keep
+Cold Coffee ₹40   ✓ keep
+```
+
+filter asks every item one yes/no question and keeps the yes ones. **3 go in, 2 come out.** It's like Swiggy's "Veg only" or "Under ₹100" switch.
+
+**map: the machine (change every one)**
+
+The story: "Sankranti offer: ₹5 off every dish."
+
+```js
+const prices = [80, 45, 40];
+const offerPrices = prices.map((p) => p - 5);
+// [75, 40, 35]
+```
+
+```
+₹80  →  ₹75
+₹45  →  ₹40
+₹40  →  ₹35
+```
+
+map changes every item. **3 go in, 3 come out.** The original `prices` is still `[80, 45, 40]`.
+
+The real use of map is turning data into HTML:
+
+```js
+const cards = dishes.map((d) => `<div class="card">${d.name}</div>`);
+```
+
+That is how apps show 50 restaurants. Nobody types 50 cards: map makes them from the data.
+
+**Both together: first choose, then change**
+
+```js
+dishes
+    .filter((d) => d.price <= 50)
+    .map((d) => d.name);
+// ["Masala Dosa", "Cold Coffee"]
+```
+
+**find: get one item**
+
+```js
+const dosa = dishes.find((d) => d.name === "Masala Dosa");
+// { name: "Masala Dosa", type: "Veg", price: 45 }, or undefined if not found
+```
+
+| Method | Goes in | Comes out | Question it asks |
+|---|---|---|---|
+| `filter` | 3 dishes | fewer dishes | "Keep this one?" |
+| `map` | 3 dishes | 3 new things | "Change it into what?" |
+| `find` | 3 dishes | 1 dish, or `undefined` | "Is this the one?" |
+
+**Practice:** `18-Map-Filter-Find/02-filter-and-map.html` (2 examples and 2 exercises each), then `budget.html`.
 
 ---
 
@@ -421,7 +478,7 @@ Debug habit: **F12 → Console** (read the red line), then **F12 → Network** (
 2. **Why use template literals?** To put values inside text easily with backticks and `${ }`.
 3. **What does destructuring do?** Takes values out of an object into variables in one line.
 4. **What does spread do?** Copies a list or an object into a new one.
-5. **map vs filter vs find?** map: same length, every item changed. filter: shorter list. find: one item.
+5. **map vs filter vs find?** filter keeps only some (fewer come out). map changes every item (same number come out). find gives one item.
 6. **What is a Promise?** A token for an answer that will come later.
 7. **Why do we need await?** To wait for the real answer instead of getting the Promise (the token).
 8. **Where can we use await?** Only inside an `async` function.
@@ -438,7 +495,8 @@ Debug habit: **F12 → Console** (read the red line), then **F12 → Network** (
 
 | Folder | What |
 |---|---|
-| `15` to `18` | ES6: arrows, template literals, destructuring, spread, map/filter/find |
+| `15` to `17` | ES6: arrows, template literals, destructuring, spread |
+| `18-Map-Filter-Find` | `02-filter-and-map.html` (examples and exercises), `budget.html` |
 | `19-Async-Await` | `why-await.html`, then `token.html` |
 | `20-JSON-and-Fetch` | JSON, and fetch `menu.json` with loading, data and error |
 | `25-API-Playground` | Clickable public APIs and Postman steps |

@@ -16,12 +16,9 @@ Suggested classroom route (60 minutes of demonstration):
           ways, the four rules, then arrows on clicks, timers and lists.
 - 8 min : template literals, destructuring and spread (16, 17).
 - 6 min : food within your budget: filter, map, find (18).
-- 8 min : why await (19/why-await.html), then the kitchen token:
-          promise, async/await, try/catch (19/token.html).
+- 8 min : the kitchen token: promise, async/await, try/catch (19).
 - 10 min: JSON, then fetch menu.json with loading, data and error (20).
           Press F12 > Network: see menu.json (200), then menuu.json (404).
-- 8 min : API Playground (25): public APIs in the browser and Postman
-          (GET, POST, PUT, DELETE).
 - 8 min : Discover recipes from TheMealDB (21). Open the API URL first.
 - 3 min : CampusBite (23). Change Filter Coffee to 30 in menu.json:
           Menu and Place Order both change.

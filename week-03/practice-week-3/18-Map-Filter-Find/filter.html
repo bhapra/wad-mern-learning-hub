@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>filter</title>
+</head>
+<body>
+    <h1>filter: keep only some</h1>
+    <p>Press F12 and open the Console.</p>
+
+<script>
+const prices = [80, 45, 40, 120];
+
+// Example 1: prices under 50
+const cheap = prices.filter((p) => p < 50);
+console.log(cheap);        // [45, 40]
+
+// Example 2: prices above 100
+const costly = prices.filter((p) => p > 100);
+console.log(costly);       // [120]
+
+// Your turn
+// F1: keep prices 50 or more        answer: [80, 120]
+// F2: keep only the price 45        answer: [45]
+</script>
+</body>
+</html>

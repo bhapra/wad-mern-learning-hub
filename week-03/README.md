@@ -18,7 +18,8 @@ Lakshmi aunty changes the menu every morning. In Week 2 the dishes were typed in
 | Folder | You learn |
 |---|---|
 | `15-Arrow-Functions` | Arrow functions from scratch: four ways, four rules, arrows on clicks, timers and lists |
-| `16`, `17`, `18` | Template literals, destructuring, spread, `map` / `filter` / `find` |
+| `16`, `17` | Template literals, destructuring, spread |
+| `18-Map-Filter-Find` | **02-filter-and-map.html** (2 examples and 2 exercises each), then budget.html |
 | `19-Async-Await` | **why-await.html** (without vs with await), then **token.html** (Promise, async, await, try/catch) |
 | `20-JSON-and-Fetch` | JSON, then `fetch` with loading, data and error |
 | `25-API-Playground` | Real public APIs in the browser and in Postman: GET, POST, PUT, DELETE |
